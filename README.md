@@ -1,5 +1,18 @@
 # 💫 About Me:
-Full Stack Web Development, MERN Stack projects, Java DSA, and AI-powered applications.<br>Open Source, Full Stack, AI/ML, and innovative web application projects.<br>System Design, Cloud (AWS), Docker, Kubernetes, Backend Scalability, and Open Source.<br>React.js, Node.js, Docker, System Design, Cloud Computing, and Generative AI (RAG & LLMs).<br>Java, Data Structures & Algorithms, MERN Stack, DBMS, SQL, REST APIs, Git, and GitHub.<br>I love turning ideas into real-world projects and solving coding challenges one commit at a time.
+<h1 align="center">Hi 👋, I'm Sonu Soni</h1>
+<h3 align="center">A Passionate Full Stack Developer and AI Enthusiast from India 🇮🇳</h3>
+
+💻 I'm a final-year Computer Science and Business Systems student at BMS Institute of Technology and Management, passionate about building scalable web applications and solving real-world problems through technology.
+
+🚀 Currently working on Full Stack Web Development, MERN Stack projects, Java DSA, and AI-powered applications.
+
+🤝 Looking to collaborate on Open Source, Full Stack, AI/ML, and innovative web application projects.
+
+🌱 Currently learning React.js, Node.js, Docker, System Design, Cloud Computing, and Generative AI (RAG & LLMs).
+
+💬 Ask me about Java, Data Structures & Algorithms, MERN Stack, DBMS, SQL, REST APIs, Git, and GitHub.
+
+⚡ Fun fact: I love turning ideas into real-world projects and solving coding challenges one commit at a time.
 
 
 ## 🌐 Socials:
